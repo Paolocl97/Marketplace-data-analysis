@@ -1,0 +1,17 @@
+# Data analysis
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Machine learning
+scikit-learn==1.10.0
+
+# PostgreSQL connection
+SQLAlchemy==2.1.9
+psycopg2-binary==2.9.13
+python-dotenv==1.2.4
+
+# Jupyter environment
+jupyter==1.1.1
+ipykernel==7.4.0

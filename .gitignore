@@ -9,10 +9,6 @@ __pycache__/
 *$py.class
 .ipynb_checkpoints/
 
-# Marketplace data
-data/raw/*
-data/processed/*
-
 # Kaggle credentials
 .kaggle/
 
